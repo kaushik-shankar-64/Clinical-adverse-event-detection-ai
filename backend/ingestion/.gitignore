@@ -1,0 +1,96 @@
+###############################
+# Environment & secrets
+###############################
+.env
+# .env.*
+*.env
+*.secret
+
+venv/
+.venv/
+ENV/
+env/
+
+###############################
+# Python bytecode
+###############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+###############################
+# Packaging / build artifacts
+###############################
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+###############################
+# Logs & reports
+###############################
+*.log
+coverage.xml
+*.cover
+.coverage
+.coverage.*
+htmlcov/
+
+###############################
+# Testing / cache
+###############################
+.pytest_cache/
+.hypothesis/
+.cache/
+
+###############################
+# Type checking
+###############################
+.mypy_cache/
+dmypy.json
+.dmypy.json
+
+###############################
+# PEP 582
+###############################
+__pypackages__/
+
+###############################
+# Jupyter
+###############################
+.ipynb_checkpoints
+
+###############################
+# IDE / Editor
+###############################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+###############################
+# OS / Misc
+###############################
+.DS_Store
+Thumbs.db
+
+###############################
+# Temporary data / scratch
+###############################
+tmp/
+temp/
+*.tmp
+*.bak
+
+###############################
+# Security: do not commit cert private keys (allow explicit .pem if needed)
+###############################
+*.key
+*.crt
+*.pem
